@@ -10,7 +10,7 @@ RUN rm -rf /usr/local/tomcat/webapps/*
 COPY mysql-connector-j-9.2.0.jar /usr/local/tomcat/lib/
 
 # Copy your WAR file to Tomcat (rename to ROOT.war for root URL)
-COPY hodpannell.war /usr/local/tomcat/webapps/hodpannell.war
+COPY e-Attandance.war /usr/local/tomcat/webapps/e-Attandance.war
 
 # Configure for Render's port
 ENV PORT 8080
